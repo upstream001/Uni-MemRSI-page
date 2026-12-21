@@ -183,8 +183,31 @@ body {
   margin-bottom: 0.75rem;
 }
 
-.publication-header .link-block a {
-  margin-block: 0.65rem 0;
+.publication-header .publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem 0.6rem;
+  margin-top: 0.65rem;
+}
+
+.publication-header .publication-links .link-block {
+  display: flex;
+  margin: 0;
+}
+
+.publication-header .publication-links .button {
+  width: auto;
+  margin: 0 !important;
+}
+
+.publication-header .publication-links .button[disabled] {
+  opacity: 1;
+  cursor: default;
+  background: var(--text-primary) !important;
+  box-shadow: var(--shadow-md);
+  transform: none;
 }
 
 .publication-authors {
