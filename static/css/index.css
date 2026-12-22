@@ -986,14 +986,14 @@ a:focus {
   margin-top: 0.75rem;
 }
 
-.depth-gallery .filmstrip {
+.recording-gallery .filmstrip {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.75rem;
   margin-bottom: 1rem;
 }
 
-.depth-gallery .clip {
+.recording-gallery .clip {
   display: flex;
   align-items: center;
   gap: 0.6rem;
@@ -1006,31 +1006,31 @@ a:focus {
   line-height: 1.4;
 }
 
-.depth-gallery .clip:hover,
-.depth-gallery .clip[aria-current="true"] {
+.recording-gallery .clip:hover,
+.recording-gallery .clip[aria-current="true"] {
   border-color: var(--primary-color);
   color: var(--primary-hover);
 }
 
-.depth-gallery .clip[aria-current="true"] {
+.recording-gallery .clip[aria-current="true"] {
   box-shadow: inset 0 0 0 1px var(--primary-color);
 }
 
-.depth-gallery .clip img {
+.recording-gallery .clip img {
   width: 39%;
   aspect-ratio: 2 / 1;
   object-fit: cover;
   border-radius: 0.3rem;
 }
 
-.depth-gallery .clip small {
+.recording-gallery .clip small {
   display: block;
   margin-top: 0.15rem;
   color: var(--text-secondary);
   font-weight: 500;
 }
 
-.depth-gallery .player {
+.recording-gallery .player {
   display: grid;
   place-items: center;
   position: relative;
@@ -1040,14 +1040,14 @@ a:focus {
   aspect-ratio: 2 / 1;
 }
 
-.depth-gallery video {
+.recording-gallery video {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: contain;
 }
 
-.depth-gallery .play {
+.recording-gallery .play {
   position: absolute;
   display: grid;
   place-items: center;
@@ -1060,31 +1060,31 @@ a:focus {
   cursor: pointer;
 }
 
-.depth-gallery .play[hidden] {
+.recording-gallery .play[hidden] {
   display: none;
 }
 
-.depth-gallery .video-note,
-.depth-gallery .moment {
+.recording-gallery .video-note,
+.recording-gallery .moment {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   gap: 0.4rem 0.9rem;
 }
 
-.depth-gallery .video-note {
+.recording-gallery .video-note {
   justify-content: space-between;
   margin-top: 0.75rem;
   color: var(--text-primary);
   font-size: 0.925rem;
 }
 
-.depth-gallery .moment {
+.recording-gallery .moment {
   flex: 1 1 26rem;
   flex-wrap: nowrap;
 }
 
-.depth-gallery .jump {
+.recording-gallery .jump {
   padding: 0;
   border: 0;
   border-bottom: 1px dotted currentColor;
@@ -1095,7 +1095,7 @@ a:focus {
 }
 
 @media (max-width: 680px) {
-  .depth-gallery .filmstrip {
+  .recording-gallery .filmstrip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

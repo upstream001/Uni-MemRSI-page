@@ -150,7 +150,7 @@
     viewer.querySelector('strong').textContent = card.querySelector('span').textContent;
     player.src = card.href;
     player.poster = card.querySelector('video').poster;
-    document.querySelector('.depth-gallery video')?.pause();
+    for (const recording of document.querySelectorAll('.recording-gallery video')) recording.pause();
     viewer.showModal();
     updateGallery();
     player.play().catch(() => {}); // Native controls remain available.
