@@ -216,25 +216,28 @@
         <p class="has-text-centered mb-5" id="real-demos-note">Four real-robot recordings, each shown from three camera views at 8× speed.</p>
         <div class="recording-gallery">
           <div class="filmstrip" role="group" aria-label="Select a real-world recording">
-            <a class="clip" aria-current="true" href="static/videos/real/01_%E5%8F%8C%E8%87%82%E5%8F%A0%E4%B8%89%E7%A2%97_%E4%B8%89%E6%9C%BA%E4%BD%8D_8x.mp4">
+            <a class="clip" aria-current="true" href="static/videos/real/01_%E5%8F%8C%E8%87%82%E5%8F%A0%E4%B8%89%E7%A2%97_%E4%B8%89%E6%9C%BA%E4%BD%8D_8x.mp4" data-caption="Stack the two nearby bowls on top of the middle bowl.">
               <img src="static/images/real-stack-bowls.webp" loading="lazy" width="192" height="96" alt=""><span>Stack three bowls<small>Two arms · 0:39</small></span>
             </a>
-            <a class="clip" href="static/videos/real/02_%E8%AE%B0%E5%BF%86%E6%8F%AD%E6%9D%AF_%E8%93%9D%E7%BA%A2%E7%BB%BF_%E4%B8%89%E6%9C%BA%E4%BD%8D_8x.mp4">
+            <a class="clip" href="static/videos/real/02_%E8%AE%B0%E5%BF%86%E6%8F%AD%E6%9D%AF_%E8%93%9D%E7%BA%A2%E7%BB%BF_%E4%B8%89%E6%9C%BA%E4%BD%8D_8x.mp4" data-caption="Memorize the colors and positions of the blocks. Cover them from left to right with inverted cups, then uncover them in red, green, blue order. Verify each target without moving the blocks, then return both arms home with the grippers open.">
               <img src="static/images/real-cup-reveal-brg.webp" loading="lazy" width="192" height="96" alt=""><span>cover_blocks<small>Blue–red–green · 1:14</small></span>
             </a>
-            <a class="clip" href="static/videos/real/03_%E5%8F%B3%E8%87%82%E6%8C%82%E6%9D%AF_%E4%B8%89%E6%9C%BA%E4%BD%8D_8x.mp4">
+            <a class="clip" href="static/videos/real/03_%E5%8F%B3%E8%87%82%E6%8C%82%E6%9D%AF_%E4%B8%89%E6%9C%BA%E4%BD%8D_8x.mp4" data-caption="Hang the pink mug on the wooden mug rack. The prompt does not specify which arm to use.">
               <img src="static/images/real-hang-mug.webp" loading="lazy" width="192" height="96" alt=""><span>Hang a mug<small>Right arm · 0:54</small></span>
             </a>
-            <a class="clip" href="static/videos/real/05_%E8%AE%B0%E5%BF%86%E6%8F%AD%E6%9D%AF_%E8%93%9D%E7%BB%BF%E7%BA%A2_%E4%B8%89%E6%9C%BA%E4%BD%8D_8x.mp4">
+            <a class="clip" href="static/videos/real/05_%E8%AE%B0%E5%BF%86%E6%8F%AD%E6%9D%AF_%E8%93%9D%E7%BB%BF%E7%BA%A2_%E4%B8%89%E6%9C%BA%E4%BD%8D_8x.mp4" data-caption="Memorize the colors and positions of the blocks. Cover them from left to right with inverted cups, then uncover them in red, green, blue order. Verify each target without moving the blocks, then return both arms home with the grippers open.">
               <img src="static/images/real-cup-reveal-bgr.webp" loading="lazy" width="192" height="96" alt=""><span>cover_blocks<small>Blue–green–red · 1:02</small></span>
             </a>
           </div>
           <div class="player">
-            <video controls playsinline preload="none" poster="static/images/real-stack-bowls.webp" width="1440" height="720" aria-label="Stack three bowls — Two arms" aria-describedby="real-demos-note">
+            <video controls playsinline preload="none" poster="static/images/real-stack-bowls.webp" width="1440" height="720" aria-label="Stack three bowls — Two arms" aria-describedby="real-demos-note real-prompt">
               <source src="static/videos/real/01_%E5%8F%8C%E8%87%82%E5%8F%A0%E4%B8%89%E7%A2%97_%E4%B8%89%E6%9C%BA%E4%BD%8D_8x.mp4" type="video/mp4">
               <a href="static/videos/real/01_%E5%8F%8C%E8%87%82%E5%8F%A0%E4%B8%89%E7%A2%97_%E4%B8%89%E6%9C%BA%E4%BD%8D_8x.mp4">Open the bowl stacking video</a>
             </video>
             <button type="button" class="play" hidden aria-label="Play selected recording"><span aria-hidden="true">▶</span></button>
+          </div>
+          <div class="video-note">
+            <p id="real-prompt"><strong>Task prompt</strong> <span aria-live="polite">Stack the two nearby bowls on top of the middle bowl.</span></p>
           </div>
         </div>
       </div>
