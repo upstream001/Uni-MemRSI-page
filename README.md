@@ -31,7 +31,6 @@ In long-horizon manipulation, a successful procedure can carry over to a new sce
 
 - **Within an episode.** The robot-use agent keeps Python tools in a persistent session and reuses them with parameters computed for the current object and scene.
 - **Across episodes.** MemRSI stores successful procedures and failure diagnoses separately. The planner tests corrections on new layouts while the model weights stay fixed.
-- **Across tasks.** Process memory records object roles and the conditions under which a procedure applies. A sorting basket and a disposal bin can both serve as the receptacle in a placement procedure.
 
 [Explore the RUA and MemRSI diagrams](https://upstream001.github.io/Uni-MemRSI-page/#method-details).
 
@@ -54,7 +53,7 @@ Weighting episodes equally yields a mean score of **93.71 / 100** and a success 
 
 ## Citation
 
-The technical report is dated December 19, 2026. [View the BibTeX entry](https://upstream001.github.io/Uni-MemRSI-page/#citation).
+The technical report is dated December 22, 2026. [View the BibTeX entry](https://upstream001.github.io/Uni-MemRSI-page/#citation).
 
 ## Acknowledgments
 
